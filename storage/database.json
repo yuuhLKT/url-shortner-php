@@ -1,0 +1,28 @@
+{
+    "urls": [
+        {
+            "id": 1,
+            "url": "https://www.youtube.com/",
+            "shortened_url_code": "DF4OS03S",
+            "created_at": "16-06-2026 16:50:07"
+        },
+        {
+            "id": 2,
+            "url": "https://www.suporte.unica.com.br",
+            "shortened_url_code": "2LYW8",
+            "created_at": "16-06-2026 17:04:17"
+        },
+        {
+            "id": 3,
+            "url": "https://www.suporte.unita.com.br",
+            "shortened_url_code": "6C4MRH",
+            "created_at": "16-06-2026 17:04:36"
+        },
+        {
+            "id": 4,
+            "url": "https://suporte.unita.com.br",
+            "shortened_url_code": "I6JA3KWWL3",
+            "created_at": "16-06-2026 17:06:56"
+        }
+    ]
+}
